@@ -17,7 +17,37 @@ Voor deze leertaak gelden de gedragscriteria:
 * P: Je analyseert een vraag, signaleert knelpunten en volgt de aangeboden oplossingsrichting
 * P: Je schetst om gedachten en processen te verkennen en abstracte begrippen over te brengen
 
-#### REST-API
+## Onderzoekje REST-API
+
+**Wat is een rest API? (Representational State Transfer en API is de afkorting van Application Program Interface)**
+
+API: Simpel uitgelegd kun je API zien als een stekker die je in een stekkerdoos (systeem of applicatie) wilt stoppen.
+Op die manier kunnen systemen en applicaties namelijk met elkaar communiceren. Een API biedt dan de ingang voor die communicatie.
+
+REST: bovenstaand geldt ook voor een REST API, maar REST wordt meestal gebruikt om webservices te ontwikkelen
+
+Verschil tussen REST en API?:
+Het grote verschil tussen API en REST API is dat een API technisch specifiek voor een platform of applicatie is geschreven, terwijl een REST-service gebouwd is op de principes van HTTP en in theorie op andere protocollen kan werken.
+
+REST is een manier om webdiensten te maken. Het bestaat uit vier verschillende levels:
+
+Level 0: Het gebruik van HTTP met XML. Meestal wordt HTTP gebruikt en wordt er slechts één methode (POST) gebruikt om resources te maken en wordt de communicatie op basis van XML gedaan.
+
+Level 1: Het werken met Resources en Collecties. Resources zijn de belangrijkste informatie-elementen van een applicatie, en deze bevinden zich in collecties. Je bouwt links tussen de resources en collecties om de juiste informatie op te halen.
+
+Level 2: HTTP-acties. Hier worden HTTP-acties zoals GET, POST, PUT, DELETE, OPTIONS en HEAD gebruikt om acties uit te voeren op resources en collecties.
+
+Level 3: Hypermedia-besturingen. Hypermedia is nodig om links te bouwen tussen resources. Het maakt het gemakkelijker om de informatie te vinden die je nodig hebt.
+
+Door deze levels te volgen, kan een API echt een RESTful API worden genoemd. REST betekent dat je werkt met collecties van resources, die op een gestructureerde manier zijn opgebouwd om de structuur voor iedere gebruiker helder te maken.
+
+<img width="500" src="https://www.edureka.co/blog/wp-content/uploads/2019/06/CRUD-Operations-What-is-REST-API-Edureka-1.png">
+<img width="500" src="https://phpenthusiast.com/theme/assets/images/blog/what_is_rest_api.png">
+
+Bron:
+- [Basis idee REST API](https://blog.wearefrank.nl/wat-is-een-rest-api-nou-echt-het-basisidee)
+
+
 Bekijk in de documentatie van de API of er voor de_user story_ een POST endpoint is en hoe die werkt. ProTip: Gebruik eventueel [Insomnia](https://insomnia.rest/) om bestaande endpoints te onderzoeken.
 
 ***
@@ -32,6 +62,7 @@ Bekijk in de documentatie van de API of er voor de_user story_ een POST endpoint
 ## Project-board (20-03-2023 | time: 5min)
 
 <img width="800" alt="Screenshot 2023-03-20 at 12 52 48" src="https://user-images.githubusercontent.com/106346778/226331887-afea655c-ab1a-4ef0-a0ca-d178e867943a.png">
+
 
 
 ## Doel van deze opdracht
