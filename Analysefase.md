@@ -44,11 +44,14 @@ Door deze levels te volgen, kan een API echt een RESTful API worden genoemd. RES
 <img width="500" src="https://www.edureka.co/blog/wp-content/uploads/2019/06/CRUD-Operations-What-is-REST-API-Edureka-1.png">
 <img width="500" src="https://phpenthusiast.com/theme/assets/images/blog/what_is_rest_api.png">
 
+
+### Uitgezocht of in de documentatie van de API of er voor de_user story_ een POST endpoint is en hoe die werkt. 
+
+
+
 Bron:
 - [Basis idee REST API](https://blog.wearefrank.nl/wat-is-een-rest-api-nou-echt-het-basisidee)
-
-
-Bekijk in de documentatie van de API of er voor de_user story_ een POST endpoint is en hoe die werkt. ProTip: Gebruik eventueel [Insomnia](https://insomnia.rest/) om bestaande endpoints te onderzoeken.
+- [Insomnia](https://insomnia.rest/) gebruikt om bestaande endpoints te onderzoeken.
 
 ***
 
