@@ -26,7 +26,7 @@ Bekijk in de documentatie van de API of er voor de_user story_ een POST endpoint
 
 ## User story
 
-
+[Als buurtbewoner wil ik een stekje kunnen toevoegen met behulp van een formulier](https://github.com/fdnd-agency/buurtcampus-oost/issues/9)
 ***
 
 ## Project-board (20-03-2023 | time: 5min)
