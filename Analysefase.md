@@ -3,6 +3,9 @@ In de analysefase inventariseer je wat er moet gebeuren om een taak uit te voere
 ## Opdracht: Ontwerp en bouw voor een opdrachtgever een interactieve toepassing die voor iedereen toegankelijk is.
 
 
+#### REST-API
+Bekijk in de documentatie van de API of er voor de_user story_ een POST endpoint is en hoe die werkt. ProTip: Gebruik eventueel [Insomnia](https://insomnia.rest/) om bestaande endpoints te onderzoeken.
+
 ***
 
 
@@ -37,5 +40,6 @@ Het doel van deze opdracht is te leren hoe je een interactieve functionalteit ka
 ***
 
 Bronnen: 
+* [Wat is een REST API nou echt: het basisidee](https://blog.wearefrank.nl/wat-is-een-rest-api-nou-echt-het-basisidee)
 [principes](https://www.w3.org/DesignIssues/Principles.html) 
 [Het web is voor iedereen](https://www.youtube.com/watch?v=UMNFehJIi0E). 
