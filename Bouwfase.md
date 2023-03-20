@@ -1,19 +1,23 @@
-voor sprint 9 gaat over het posten van data met behulp van de REST-API. 
-Je bouwt je website in 3 lagen, volgens het principe van _Progressive Enhancement_. 
+Voor sprint 9 gaat over het posten van data met behulp van de REST-API. 
 
 <br>[Progressive enhancement](https://briefs.video/videos/is-progressive-enhancement-dead-yet/) is een _(coding) strategy_ waarmee je er voor kan zorgen dat je website het altijd doet. 
 
-Fase 1 
 
+Je bouwt je website in 3 lagen, volgens het principe van _Progressive Enhancement_. 
 1. Eerst bouw je de _core functionality_ van je website in HTML en met behulp van formulieren en NodeJS, voor het server-side afhandelen van het posten van data. (Content layer)
-
-Fase 2
-
 2. Daarna voeg je CSS toe voor feedback voor de gebruiker en om de huisstijl toe te passen. (Presentation layer)
-
-fase 3 
-
 3. Tot slot voeg je JavaScript (en CSS) toe om de User Experience te verbeteren. (Client-side scripting)
+
+#### Inrichten ontwikkelomgeving
+
+Je gaat een server-side website bouwen met Node/Express/EJS gebaseerd op een REST API met JSON. Installeer de Node ontwikkelomgeving en installeer de packages die je nodig hebt. Maak de files en folders aan die je nodig hebt op de Node server. Hint: Gebruik hiervoor `npm init` en `npm install express ejs dotenv` als je from scratch wilt beginnen, of kopieer je project uit de vorige sprint en voer `npm install` uit.
+
+#### Progressive enhancement
+Progressive enhancement is een _(coding) strategy_ waarmee je er voor kan zorgen dat je website het altijd doet. 
+
+1. Eerst bouw je de _core functionality_ van je website in HTML en met behulp van formulieren en NodeJS, voor het server-side afhandelen van het posten van data. 
+2. Daarna voeg je CSS toe voor feedback voor de gebruiker en om de huisstijl toe te passen.
+3. Tot slot voeg je client-side Javascript toe om de _User Experience_ te verbeteren.
 
 
 
@@ -22,3 +26,10 @@ fase 3
 ## Bronnen: 
 
 <br>[Progressive enhancement](https://briefs.video/videos/is-progressive-enhancement-dead-yet/) is een _(coding) strategy_ waarmee je er voor kan zorgen dat je website het altijd doet. 
+
+### Bronnen bouwfase
+
+* [JavaScript Fetch API Ultimate Guide](https://blog.webdevsimplified.com/2022-01/js-fetch-api/)
+* [Understanding Progressive Enhancement](https://alistapart.com/article/understandingprogressiveenhancement/)
+* [The power of progressive enhancement](https://archive.hankchizljaw.com/wrote/the-power-of-progressive-enhancement/)
+<!-- * [Progressive Enhancement and Data Visualizations](https://css-tricks.com/progressive-enhancement-data-visualizations/) -->
