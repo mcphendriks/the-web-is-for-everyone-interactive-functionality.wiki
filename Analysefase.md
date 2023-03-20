@@ -29,9 +29,9 @@ Bekijk in de documentatie van de API of er voor de_user story_ een POST endpoint
 
 ***
 
-## Project board (20-03-2023 | time: 5min)
+## Project-board (20-03-2023 | time: 5min)
 
-<img width="500" alt="Screenshot 2023-03-20 at 12 52 48" src="https://user-images.githubusercontent.com/106346778/226331887-afea655c-ab1a-4ef0-a0ca-d178e867943a.png">
+<img width="800" alt="Screenshot 2023-03-20 at 12 52 48" src="https://user-images.githubusercontent.com/106346778/226331887-afea655c-ab1a-4ef0-a0ca-d178e867943a.png">
 
 
 ## Doel van deze opdracht
