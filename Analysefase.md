@@ -2,13 +2,28 @@ In de analysefase inventariseer je wat er moet gebeuren om een taak uit te voere
 
 ## Opdracht: Ontwerp en bouw voor een opdrachtgever een interactieve toepassing die voor iedereen toegankelijk is.
 
+
+***
+
+
+## User story
+
+
+***
+
+
+## 
+
 ## Doel van deze opdracht
 
 Tim Berners-Lee, de uitvinder van het internet zei: "_The power of the Web is in its universality. Access by everyone regardless of disability is an essential aspect._"
 
+
 ### Deze opdracht is done als:
 
 Het doel van deze opdracht is te leren hoe je een interactieve functionalteit kan ontwerpen en maken met behulp van _Progressive Enhancement_ zodat het voor iedereen toegankelijk is.
+
+
 
 
 - [ ] Je hebt interactieve functionaliteit ontworpen en gemaakt met Node, Express en EJS en een REST API en client-side JS, CSS en HTML
@@ -18,6 +33,8 @@ Het doel van deze opdracht is te leren hoe je een interactieve functionalteit ka
 - [ ] Je hebt je werk getest in verschillende browsers en devices en de test gedocumenteerd in je wiki
 - [ ] Je hebt comments in je Node-code waarmee de server-side code is uitgelegd
 - [ ] Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Progressive Enhancement is en hoe je dit hebt toegepast
+
+***
 
 Bronnen: 
 [principes](https://www.w3.org/DesignIssues/Principles.html) 
