@@ -17,12 +17,11 @@ Voor deze leertaak gelden de gedragscriteria:
 * P: Je analyseert een vraag, signaleert knelpunten en volgt de aangeboden oplossingsrichting
 * P: Je schetst om gedachten en processen te verkennen en abstracte begrippen over te brengen
 
-
-
 #### REST-API
 Bekijk in de documentatie van de API of er voor de_user story_ een POST endpoint is en hoe die werkt. ProTip: Gebruik eventueel [Insomnia](https://insomnia.rest/) om bestaande endpoints te onderzoeken.
 
 ***
+
 
 
 ## User story
@@ -30,20 +29,14 @@ Bekijk in de documentatie van de API of er voor de_user story_ een POST endpoint
 
 ***
 
+## Project board (20-03-2023 | time: 5min)
 
-## 
+<img width="500" alt="Screenshot 2023-03-20 at 12 52 48" src="https://user-images.githubusercontent.com/106346778/226331887-afea655c-ab1a-4ef0-a0ca-d178e867943a.png">
+
 
 ## Doel van deze opdracht
 
-Tim Berners-Lee, de uitvinder van het internet zei: "_The power of the Web is in its universality. Access by everyone regardless of disability is an essential aspect._"
-
-
-### Deze opdracht is done als:
-
 Het doel van deze opdracht is te leren hoe je een interactieve functionalteit kan ontwerpen en maken met behulp van _Progressive Enhancement_ zodat het voor iedereen toegankelijk is.
-
-
-
 
 - [ ] Je hebt interactieve functionaliteit ontworpen en gemaakt met Node, Express en EJS en een REST API en client-side JS, CSS en HTML
 - [ ] Jouw gebruikers kunnen iets achterlaten op jouw website (user generated content)
