@@ -11,7 +11,8 @@ Taken van sprint 8:
 - Footer bouwen
 
 
-QUOTE: "The power of the Web is in its universality. Access by everyone regardless of disability is an essential aspect."
+**QUOTE: "The power of the Web is in its universality. Access by everyone regardless of disability is an essential aspect."**
+- Tim Berners-Lee,
 
 
 #### Reflectie leerdoel Sprint 9
