@@ -6,7 +6,7 @@ In de analysefase inventariseer je wat er moet gebeuren om een taak uit te voere
 
 Tim Berners-Lee, de uitvinder van het internet zei: "_The power of the Web is in its universality. Access by everyone regardless of disability is an essential aspect._"
 
-###Deze opdracht is done als:
+### Deze opdracht is done als:
 
 Het doel van deze opdracht is te leren hoe je een interactieve functionalteit kan ontwerpen en maken met behulp van _Progressive Enhancement_ zodat het voor iedereen toegankelijk is.
 
