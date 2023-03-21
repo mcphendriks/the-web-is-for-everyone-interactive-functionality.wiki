@@ -47,7 +47,11 @@ Door deze levels te volgen, kan een API echt een RESTful API worden genoemd. RES
 De vier function of rest API = Create, Read, Update, and Delete (CRUD) are the four basic functions that models should be able to do, at most.
 
 
-### Uitgezocht of in de documentatie van de API of er voor de_user story_ een POST endpoint is en hoe die werkt. 
+### Uitgezocht of in de documentatie van de API of er voor de_user story_ een POST endpoint is en hoe die werkt.
+
+
+
+ 
 
 
 
