@@ -44,6 +44,8 @@ Door deze levels te volgen, kan een API echt een RESTful API worden genoemd. RES
 <img width="500" src="https://www.edureka.co/blog/wp-content/uploads/2019/06/CRUD-Operations-What-is-REST-API-Edureka-1.png">
 <img width="500" src="https://phpenthusiast.com/theme/assets/images/blog/what_is_rest_api.png">
 
+Create, Read, Update, and Delete (CRUD) are the four basic functions that models should be able to do, at most.
+
 
 ### Uitgezocht of in de documentatie van de API of er voor de_user story_ een POST endpoint is en hoe die werkt. 
 
