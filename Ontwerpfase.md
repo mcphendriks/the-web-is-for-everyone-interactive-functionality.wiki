@@ -6,7 +6,7 @@ In de ontwerpfase bedenk en schets je eerst wat je gaat maken. Voor deze opdrach
 ### ontwerp _core functionality_
 Eerst ontwerp en bouw je de _core functionality_ van je website in HTML en met behulp van formulieren en NodeJS, voor het server-side afhandelen van het posten van data. 
 
-Ik een schets waar NodeJS gebruik om de gegevens van het formulier op te vangen die door de gebruiker zijn ingevoerd en deze op te slaan in een database. 
+Ik maak een schets waar NodeJS gebruikt wordt om de gegevens van het formulier op te vangen die door de gebruiker zijn ingevoerd en deze op te slaan in een database. 
 
 <img width="528" alt="Screenshot 2023-03-22 at 13 22 27" src="https://user-images.githubusercontent.com/106346778/226903757-41dcc22d-a937-401a-bca3-2eebe912f25b.png">
 <img width="392" alt="Screenshot 2023-03-22 at 13 22 18" src="https://user-images.githubusercontent.com/106346778/226903765-23d16682-a945-43f9-ba86-4af1c424d6fb.png">
