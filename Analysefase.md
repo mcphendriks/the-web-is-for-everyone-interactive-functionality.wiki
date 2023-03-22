@@ -50,8 +50,8 @@ De vier function of rest API = Create, Read, Update, and Delete (CRUD) are the f
 ### Uitgezocht of in de documentatie van de API of er voor de_user story_ een POST endpoint is en hoe die werkt.
 
 
+<img width="500" alt="Screenshot 2023-03-22 at 13 18 08" src="https://user-images.githubusercontent.com/106346778/226903111-05bb5f60-3d4a-4d57-a3aa-9dfa27ced42e.png">
 
- 
 
 
 
