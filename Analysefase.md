@@ -52,6 +52,8 @@ De vier function of rest API = Create, Read, Update, and Delete (CRUD) are the f
 
 <img width="500" alt="Screenshot 2023-03-22 at 13 18 08" src="https://user-images.githubusercontent.com/106346778/226903111-05bb5f60-3d4a-4d57-a3aa-9dfa27ced42e.png">
 
+- **Query is vraag of zoekopdracht.**
+<img width="626" alt="Screenshot 2023-03-23 at 13 22 48" src="https://user-images.githubusercontent.com/106346778/227202702-f404ea13-21b3-441a-8a02-14f67ff5603a.png">
 
 
 
