@@ -5,3 +5,10 @@ Het web is geen gecontroleerde (programmeer) omgeving, je kunt er gerust van uit
 In de testfase test je website in verschillende browsers en devices.
 
 Gebruik [caniuse.com](https://caniuse.com), [html5test.com](https://html5test.com), [css3test.com](http://css3test.com) en [kangax.github.io/compat-table/es6/](https://kangax.github.io/compat-table/es6/) om je code te testen en te achterhalen welke technieken browsers ondersteunen. 
+
+
+### Fix Issues
+In de eerste regel binnen de loop gebruik ik "stekje.fotos" in plaats van "stekjes.fotos". Deze inconsistentie veroorzaakte de fout waardoor mijn data uit de api niet werd getoond. 
+Zie oplossing ->
+[fix: issue variable names](https://github.com/mcphendriks/the-web-is-for-everyone-interactive-functionality/commit/ae5808f27522836b283a84d86619b00841d87045#diff-1569f6145cede5d8e6ae231f567225ca24c0ab22477a9b04595114471af3c90a)
+
