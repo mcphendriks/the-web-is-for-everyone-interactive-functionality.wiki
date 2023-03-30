@@ -13,3 +13,6 @@ In de eerste regel binnen de loop gebruik ik "stekje.fotos" in plaats van "stekj
 Zie oplossing ->
 [fix: issue variable names](https://github.com/mcphendriks/the-web-is-for-everyone-interactive-functionality/commit/ae5808f27522836b283a84d86619b00841d87045#diff-1569f6145cede5d8e6ae231f567225ca24c0ab22477a9b04595114471af3c90a)
 
+
+
+
