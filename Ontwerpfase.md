@@ -78,15 +78,10 @@ Wanneer de gebruiker geen gerelateerde afbeelding is geupload, wordt er dan ook 
 
 
 
+### Presentatie ontwerpkeuzes en code toelichting
 
+<img width="509" src="https://user-images.githubusercontent.com/106346778/228782214-960905ee-1dff-42ef-996f-068f2ee17eb4.jpg">
 
-
-
- 
-
-
-
-Vraag: terug navigeren naar bovenaan de pagina of onderaan de pagina 
 
 ### Bronnen ontwerpfase
 * [Wireframing User Flow with Wireflows](https://balsamiq.com/learn/articles/wireflows/)
