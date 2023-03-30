@@ -72,6 +72,21 @@ Feedback student: De feedback aan de gebruiker tijdens error verplichten velden 
 Teken de _core-functionalty_ van de _user story_ in een wireflow. Zorg dat je de verschillende states van het formulier, het versturen van data, een _succes state_ en mogelijke _errors_ ook tekent. 
 
 -  **_Reflectie_**
+Tijdens dit proces ben ik tegen een aantal vragen aan gelopen: Hoeveel fotos mag de gebruiker uploaden van het plantje, mocht je meerdere foto's willen selecteren wordt er dan ook een error aangegeven?
+Wanneer de gebruiker geen gerelateerde afbeelding is geupload, wordt er dan ook een error state aangegeven of hoe kan de buurtcampus dit controleren? Wat werkt beter voor de gebruiker als de "terug link" onderaan de button staat of juist boven het formulier? 
+
+
+
+
+
+
+
+
+ 
+
+
+
+Vraag: terug navigeren naar bovenaan de pagina of onderaan de pagina 
 
 ### Bronnen ontwerpfase
 * [Wireframing User Flow with Wireflows](https://balsamiq.com/learn/articles/wireflows/)
