@@ -3,6 +3,15 @@ Voor sprint 9 gaat over het posten van data met behulp van de REST-API.
 
 ### Werkwijze
 
+In de bouwfase liep ik vast op het navigeren op dezelfde pagina en vervolgens via deze  [Link](quora.com/How-do-you-link-a-navigation-bar-to-a-section-on-the-same-page ) ben ik erachter gekomen dat ik de href #id_name in uw navigatiebalk een "taglink" te geven en vervolgens deze href-hashnaam toe te voegen aan het id-kenmerk van de inhouds sectie.
+
+```
+<a href="#info"> about </a> 
+ 
+<section id="info"> </section> 
+```
+Vervolgens navigeert dit naar het gedeelte waar u deze naam als ID op de pagina hebt toegevoegd.
+
 <br>[Progressive enhancement](https://briefs.video/videos/is-progressive-enhancement-dead-yet/) is een _(coding) strategy_ waarmee je er voor kan zorgen dat je website het altijd doet. 
 
 
