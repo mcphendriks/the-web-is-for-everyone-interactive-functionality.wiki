@@ -1,29 +1,77 @@
 In de ontwerpfase bedenk en schets je eerst wat je gaat maken. Voor deze opdracht doorloop je meerdere keren de DLC omdat je de functionaliteit in 3 lagen gaat opbouwen, volgens het principe van _Progressive Enhancement_. Je gaat dan ook meerdere keren schetsen.
 
 ### Side-map 
+_(Day 2 | 21-03-2023)_
+
 <img width="500" alt="Screenshot 2023-03-22 at 13 38 08" src="https://user-images.githubusercontent.com/106346778/226907026-b57b9bb0-0e71-4666-9ae9-16b89a76cf63.png">
 
-### ontwerp _core functionality_
-Eerst ontwerp en bouw je de _core functionality_ van je website in HTML en met behulp van formulieren en NodeJS, voor het server-side afhandelen van het posten van data. 
+***
 
-Ik maak een schets waar NodeJS gebruikt wordt om de gegevens van het formulier op te vangen die door de gebruiker zijn ingevoerd en deze op te slaan in een database. 
 
-<img width="528" alt="Screenshot 2023-03-22 at 13 22 27" src="https://user-images.githubusercontent.com/106346778/226903757-41dcc22d-a937-401a-bca3-2eebe912f25b.png">
-<img width="392" alt="Screenshot 2023-03-22 at 13 22 18" src="https://user-images.githubusercontent.com/106346778/226903765-23d16682-a945-43f9-ba86-4af1c424d6fb.png">
+### Ontwerp _core functionality_ / breakdown  
+_(Day 2 | 21-03-2023)_
 
-en vervolgens heb ik een schets gemaakt waar ik NodeJS gebruikt om de gebruiker te laten weten of hun stekje succesvol is verwerkt of niet. (NOG TOEVOEGEN NIET SUCCESVOL VERWERKT)
+Eerst heb ik mijn _core-functionality van mijn website in HTML ontworpen. 
+Vervolgen heb ik de HTML code elementen uitgeschreven Ik ben mobile-first begonnen en heb vervolgens een desktop design gemaakt.
 
-Ik ben erachter gekomen dat ik de gebruiker nog niet laat laten als het stekje nog niet succesvol is toegevoegd aan de de overzichtspagina.
+Maak een breakdown-schets waarin je de juiste HTML formulier-elementen die je nodig hebt beschrijft en pseudeo-code voor wat er server-side in NodeJS gebeurt. Ik maak een schets waar NodeJS gebruikt wordt om de gegevens van het formulier op te vangen die door de gebruiker zijn ingevoerd en deze op te slaan in een database.  met behulp van formulieren en NodeJS, voor het server-side afhandelen van het posten van data. 
+
+<img width="600" alt="Screenshot 2023-03-22 at 13 22 27" src="https://user-images.githubusercontent.com/106346778/226903757-41dcc22d-a937-401a-bca3-2eebe912f25b.png">
+<img width="300" alt="Screenshot 2023-03-22 at 13 22 18" src="https://user-images.githubusercontent.com/106346778/226903765-23d16682-a945-43f9-ba86-4af1c424d6fb.png">
+
 
 <img width="516" alt="Screenshot 2023-03-22 at 13 25 08" src="https://user-images.githubusercontent.com/106346778/226904269-4be25d8a-13a2-495f-b396-b434500929da.png">
 <img width="528" alt="Screenshot 2023-03-22 at 13 22 27" src="https://user-images.githubusercontent.com/106346778/226903757-41dcc22d-a937-401a-bca3-2eebe912f25b.png">
 
-#### Wireflow
+- **_Reflectie_**
+Ik ben erachter gekomen dat ik de gebruiker nog niet laat weten als het stekje nog niet succesvol is toegevoegd aan de overzichtspagina. Dit heb ik vervolgens uitgewerkt tijdens het maken van de onderstaande wireflow.
+
+
+***
+
+
+#### Wireflow 
+
+_(Day 1 | 20-03-2023)_
+
+<img width="284" alt="Screenshot 2023-03-30 at 10 18 36" src="https://user-images.githubusercontent.com/106346778/228774369-0cd856c3-ede9-40fd-9448-799fe9792e59.png">
+
+- **_Reflectie_**
+Feedback student: Er wordt geen terug optie weergegeven wanneer de gebruiker terug wil naar het overzicht 
+
+
+## User story in 3 lagen: 
+
+_(Day 7 | 28-03-2023)_
+
+**Loading state after submit button**
+
+<img width="190" alt="Screenshot 2023-03-30 at 10 33 59" src="https://user-images.githubusercontent.com/106346778/228778364-84ac1b0b-11eb-41cc-b1bb-0842f3b1a5e3.png">
+<img width="500" alt="Screenshot 2023-03-30 at 10 33 33" src="https://user-images.githubusercontent.com/106346778/228778359-927340ab-6c25-4a87-9ada-bae60705dc34.png">
+
+**Error state | Focus state**
+
+<img width="625" alt="Screenshot 2023-03-30 at 10 37 40" src="https://user-images.githubusercontent.com/106346778/228779236-d81f19cb-2856-453a-9c17-cebc07df1ad7.png">
+
+**Loading state form**
+
+
+<img width="509" alt="Screenshot 2023-03-30 at 10 40 38" src="https://user-images.githubusercontent.com/106346778/228779983-436498ab-9afa-4571-9756-0b11d86492a8.png">
+
+
+
+
+- **_Reflectie_**
+Feedback student: De feedback aan de gebruiker tijdens error verplichten velden wordt in het engels weergegeven, maar de gebruikers zijn Nederlands. Tijdens het bouwen ben ik erachter gekomen dat ik nog een error state wanneer een bestand te groot is. Dit heb geleerd in de les van Krijn.
+
+
+
+
+
+
 Teken de _core-functionalty_ van de _user story_ in een wireflow. Zorg dat je de verschillende states van het formulier, het versturen van data, een _succes state_ en mogelijke _errors_ ook tekent. 
 
-#### Breakdown
-Maak een breakdown-schets waarin je de juiste HTML formulier-elementen die je nodig hebt beschrijft en pseudeo-code voor wat er server-side in NodeJS gebeurt. 
-
+-  **_Reflectie_**
 
 ### Bronnen ontwerpfase
 * [Wireframing User Flow with Wireflows](https://balsamiq.com/learn/articles/wireflows/)
