@@ -12,7 +12,7 @@ Test je site op verschillende devices
 
 **Op welk apparaat heb je getest?**
 iphone 13 PRO: - Scherm beweegt horizontaal, foto laat niet in cyclic.
-Ipod in safari browser: Het hamburger menu is niet meer zichtbaar, maar wel de dropdownlist met links in de navigatie-bar erin. De position center werkt niet van mijn formulier: 
+Ipod in safari browser versie 6.0: Het hamburger menu is niet meer zichtbaar, maar wel de dropdownlist met links in de navigatie-bar erin. De position center werkt niet van mijn formulier: 
 
 Bij bovenstaande apparaten moet ik eerst naar github om naar cyclic url link te gaan. Als ik de cyclic url uittyp geeft die een error foutmelding aan in de browser. 
  
