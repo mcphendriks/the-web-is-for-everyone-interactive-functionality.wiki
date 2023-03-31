@@ -16,14 +16,10 @@ Ipod in safari browser: Het hamburger menu is niet meer zichtbaar, maar wel de d
 
 Bij bovenstaande apparaten moet ik eerst naar github om naar cyclic url link te gaan. Als ik de cyclic url uittyp geeft die een error foutmelding aan in de browser. 
  
+**Op welke browser heb je getest?**
+
 Huawei browser 2 jaar oud: Drop down - filter dropdown click functie werkt niet in JS. 
 
-
-
-
-
-
-**Op welke browser heb je getest?**
 
 **-Op welke browser versie heb je getest?**
 
