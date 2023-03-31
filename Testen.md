@@ -23,6 +23,7 @@ Huawei browser 2 jaar oud: Drop down - filter dropdown click functie werkt niet 
 
 
 **-Op welke browser versie heb je getest?**
+Chrome 102 is a web browser
 
 
 ### Fix Issues
