@@ -19,7 +19,7 @@ Bij bovenstaande apparaten moet ik eerst naar github om naar cyclic url link te 
 **Op welke browser heb je getest?**
 Iphone 5s safari browser 12
 
-Huawei browser 2 jaar oud: Drop down - filter dropdown click functie werkt niet in JS. 
+Huawei browser 2 jaar oud: Drop down - filter dropdown click functie werkt niet in JS. Werkt wel 
 
 
 **-Op welke browser versie heb je getest?**
