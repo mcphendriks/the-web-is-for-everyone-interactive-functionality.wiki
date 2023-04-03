@@ -19,6 +19,8 @@ Voor deze leertaak gelden de gedragscriteria:
 
 ## Onderzoekje REST-API
 
+📅 _(Day 1 | 20-03-2023)_
+
 **Wat is een rest API? (Representational State Transfer en API is de afkorting van Application Program Interface)**
 
 API: Simpel uitgelegd kun je API zien als een stekker die je in een stekkerdoos (systeem of applicatie) wilt stoppen.
@@ -70,7 +72,9 @@ Bron:
 [Als buurtbewoner wil ik een stekje kunnen toevoegen met behulp van een formulier](https://github.com/fdnd-agency/buurtcampus-oost/issues/9)
 ***
 
-## Project-board (20-03-2023 | time: 5min)
+## Project-board 
+
+📅 _(Day 1 | 20-03-2023)_
 
 <img width="800" alt="Screenshot 2023-03-20 at 12 52 48" src="https://user-images.githubusercontent.com/106346778/226331887-afea655c-ab1a-4ef0-a0ca-d178e867943a.png">
 
