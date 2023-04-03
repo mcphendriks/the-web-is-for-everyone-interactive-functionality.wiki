@@ -1,7 +1,7 @@
 In de ontwerpfase bedenk en schets je eerst wat je gaat maken. Voor deze opdracht doorloop je meerdere keren de DLC omdat je de functionaliteit in 3 lagen gaat opbouwen, volgens het principe van _Progressive Enhancement_. Je gaat dan ook meerdere keren schetsen.
 
 ### Side-map 
-_(Day 2 | 21-03-2023)_
+📅 _(Day 2 | 21-03-2023)_
 
 <img width="500" alt="Screenshot 2023-03-22 at 13 38 08" src="https://user-images.githubusercontent.com/106346778/226907026-b57b9bb0-0e71-4666-9ae9-16b89a76cf63.png">
 
@@ -9,7 +9,7 @@ _(Day 2 | 21-03-2023)_
 
 
 ### Ontwerp _core functionality_ / breakdown  
-_(Day 2 | 21-03-2023)_
+📅 _(Day 2 | 21-03-2023)_
 
 Eerst heb ik mijn _core-functionality van mijn website in HTML ontworpen. 
 Vervolgen heb ik de HTML code elementen uitgeschreven Ik ben mobile-first begonnen en heb vervolgens een desktop design gemaakt.
@@ -32,7 +32,7 @@ Ik ben erachter gekomen dat ik de gebruiker nog niet laat weten als het stekje n
 
 #### Wireflow 
 
-_(Day 1 | 20-03-2023)_
+📅 _(Day 1 | 20-03-2023)_
 
 <img width="284" alt="Screenshot 2023-03-30 at 10 18 36" src="https://user-images.githubusercontent.com/106346778/228774369-0cd856c3-ede9-40fd-9448-799fe9792e59.png">
 
@@ -42,7 +42,7 @@ Feedback student: Er wordt geen terug optie weergegeven wanneer de gebruiker ter
 
 ## User story in 3 lagen: 
 
-_(Day 7 | 28-03-2023)_
+📅 _(Day 7 | 28-03-2023)_
 
 **Loading state after submit button**
 
@@ -79,7 +79,7 @@ Wanneer de gebruiker geen gerelateerde afbeelding is geupload, wordt er dan ook 
 
 
 ### Presentatie ontwerpkeuzes en code toelichting
-_(Day 5 | 24-03-2023)_
+📅 _(Day 5 | 24-03-2023)_
 
 Tijdens deze presentatie ben ik er achter gekomen...... .
 
