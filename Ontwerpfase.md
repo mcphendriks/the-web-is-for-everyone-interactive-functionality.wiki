@@ -88,6 +88,24 @@ Issues ingeschoten:
 
 <img width="509" src="https://user-images.githubusercontent.com/106346778/228782214-960905ee-1dff-42ef-996f-068f2ee17eb4.jpg">
 
+## Control-flow 
+
+
+Door het gebruik maken een Control Flow beschrijf ik de logica/ structuur van je code. En toont ik de volgorde van methodes en functies die  Hierdoor  krijg ik een duidelijk overzicht van hoe de code werkt en in welke volgorde.
+
+_Mijn bevinden tijdens de control flow:_
+Tijdens de control flow heb ik opgemerkt dat mijn naamgeving van de files zijn niet logische, zowel mijn client-side.ejs en server-side.js files. Zoals je kan zien geven betekent file-plantNew en file-plantForm hetzelfde. Er wordt namelijk aan de hand van een formulier invullen  een nieuw plantje geupload. Dit kan dus voor verwarring zorgen voor zowel mijzelf en mensen die een code-review doen. Vervolgens kun je hier zien (link issues) hoe ik de naamgeving heb aangepast. 
+
+**JS-files**
+
+<img width="200" alt="Screenshot 2023-04-04 at 15 29 56" src="https://user-images.githubusercontent.com/106346778/229809147-cc3486ae-2f68-4ada-a9b6-8486354ac29c.png">
+
+**Ejs-files**
+
+<img width="200" alt="Screenshot 2023-04-04 at 15 30 16" src="https://user-images.githubusercontent.com/106346778/229809153-2210c8b3-f9b6-4e7f-810b-c21e6e4b0a4e.png">
+
+
+
 
 ### Bronnen ontwerpfase
 * [Wireframing User Flow with Wireflows](https://balsamiq.com/learn/articles/wireflows/)
