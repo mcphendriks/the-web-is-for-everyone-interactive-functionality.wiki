@@ -11,7 +11,7 @@ In de ontwerpfase bedenk en schets je eerst wat je gaat maken. Voor deze opdrach
 ### Ontwerp _core functionality_ / breakdown  
 📅 _(Day 2 | 21-03-2023)_
 
-Eerst heb ik mijn _core-functionality van mijn website in HTML ontworpen. 
+Eerst heb ik mijn _core-functionality_ van mijn website in HTML ontworpen. 
 Vervolgen heb ik de HTML code elementen uitgeschreven Ik ben mobile-first begonnen en heb vervolgens een desktop design gemaakt.
 
 Maak een breakdown-schets waarin je de juiste HTML formulier-elementen die je nodig hebt beschrijft en pseudeo-code voor wat er server-side in NodeJS gebeurt. Ik maak een schets waar NodeJS gebruikt wordt om de gegevens van het formulier op te vangen die door de gebruiker zijn ingevoerd en deze op te slaan in een database.  met behulp van formulieren en NodeJS, voor het server-side afhandelen van het posten van data. 
