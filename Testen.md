@@ -8,7 +8,7 @@ Gebruik [caniuse.com](https://caniuse.com), [html5test.com](https://html5test.co
 
 ### Presenteren opdrachtgever 
 
-### Design / Code Review
+### Progressive Enhancement
 
 Test je site op verschillende devices
 
