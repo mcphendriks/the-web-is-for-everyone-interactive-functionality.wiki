@@ -6,6 +6,8 @@ In de testfase test je website in verschillende browsers en devices.
 
 Gebruik [caniuse.com](https://caniuse.com), [html5test.com](https://html5test.com), [css3test.com](http://css3test.com) en [kangax.github.io/compat-table/es6/](https://kangax.github.io/compat-table/es6/) om je code te testen en te achterhalen welke technieken browsers ondersteunen. 
 
+### Presenteren opdrachtgever 
+
 ### Design / Code Review
 
 Test je site op verschillende devices
