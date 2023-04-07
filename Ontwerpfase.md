@@ -90,6 +90,8 @@ Issues ingeschoten:
 
 ## Control-flow 
 
+### V1 en V2 Schets 
+
 
 Door het gebruik maken een Control Flow beschrijf ik de logica/ structuur van je code. En toont ik de volgorde van methodes en functies die  Hierdoor  krijg ik een duidelijk overzicht van hoe de code werkt en in welke volgorde.
 
