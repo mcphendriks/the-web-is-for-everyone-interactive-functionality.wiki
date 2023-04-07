@@ -8,6 +8,30 @@ Gebruik [caniuse.com](https://caniuse.com), [html5test.com](https://html5test.co
 
 ### Presenteren opdrachtgever 
 
+#### Vragen en antwoord 
+
+
+| Vragen       | Antwoorden    |
+| ------------- | ------------- |
+| 1.Is het verplicht om een afbeelding te uploaden bij het plaatsen van een stekje? | Content Cell  |
+| 2. Hoe kan de toegankelijkheid van de website in verschillende talen worden verbeterd voor de doelgroep in Amsterdam-Oost? | Content Cell  |
+| 3. Wat is jouw mening over het al dan niet toevoegen van een zand-sectie en wat vind je van de kleurencombinatie? | Content Cell  |
+| 4. Moet het overzicht van planten wel of niet zichtbaar zijn op de homepagina? | |
+| 5. Zou het nuttig zijn om selectie label opties toe te voegen aan het formulier? ||
+| 6. Moet een gebruiker in staat zijn om meerdere plantjes tegelijk te uploaden of niet? ||
+
+
+
+https://digitaaltoegankelijk.nl/kennisbank/hoe-ga-je-om-met-verschillende-talen-op-een-website/
+
+### Reflectie 
+
+Dives en browseries versie niet benoemt tijdens het presenteren. 
+
+
+
+#### Issues aangemaakt voor TO-DO's Sprint 10 
+
 ### Progressive Enhancement
 
 Test je site op verschillende devices
