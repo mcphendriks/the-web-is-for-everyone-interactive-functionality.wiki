@@ -29,7 +29,7 @@ Chrome 102 is a web browser
 
 **Schiet issues in op jezelf en bij andere!**
 
-###Toegankelijkheid 
+### Toegankelijkheid 
 
 ### Fix Issues
 #1 
