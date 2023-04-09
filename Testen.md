@@ -8,7 +8,6 @@ Gebruik [caniuse.com](https://caniuse.com), [html5test.com](https://html5test.co
 
 ### Presenteren opdrachtgever 
 
-Doc opdrachtgever presentatie: documenteer in de wiki de presentatie benoem dat de cards leuk waren en het idee van de nieuwsbrief om op de hoogte te blijven. Omschrijf ook de conversatie met 2e jaars over het wel of niet toevoegen van overzichtspagina hompage + tinder flow + carousel info pagina. + naamgeving stekje of plant -> emailen
 
 #### Vragen en antwoord 
 
@@ -16,19 +15,23 @@ Doc opdrachtgever presentatie: documenteer in de wiki de presentatie benoem dat 
 | Vragen       | Antwoorden    |
 | ------------- | ------------- |
 | 1.Is het verplicht om een afbeelding te uploaden bij het plaatsen van een stekje? | Content Cell  |
-| 2. Hoe kan de toegankelijkheid van de website in verschillende talen worden verbeterd voor de doelgroep in Amsterdam-Oost? | Content Cell  |
-| 3. Wat is jouw mening over het al dan niet toevoegen van een zand-sectie en wat vind je van de kleurencombinatie? | Content Cell  |
-| 4. Moet het overzicht van planten wel of niet zichtbaar zijn op de homepagina? | |
-| 5. Zou het nuttig zijn om selectie label opties toe te voegen aan het formulier? ||
-| 6. Moet een gebruiker in staat zijn om meerdere plantjes tegelijk te uploaden of niet? ||
-
-
-
-https://digitaaltoegankelijk.nl/kennisbank/hoe-ga-je-om-met-verschillende-talen-op-een-website/
+| 2. Hoe kan de toegankelijkheid van de website in verschillende talen worden verbeterd voor de doelgroep in Amsterdam-Oost? | Opdrachtgever, heeft hier zelf nog niet over nagedacht, en gaf aan dit voor te leggen, en ik heb aangegeven dat ik zou onderzoeken wat hierin mogelijk is: [Implementeren van verschillende talen op de website]( https://digitaaltoegankelijk.nl/kennisbank/hoe-ga-je-om-met-verschillende-talen-op-een-website/)  |
+| 3. Wat is jouw mening over het al dan niet toevoegen van een zand-sectie en wat vind je van de kleurencombinatie? | De opdrachtgever wilt dit behouden  |
+| 4. Moet het overzicht van planten wel of niet zichtbaar zijn op de homepagina? | De opdrachtgever had hier geen mening over en vroeg een 2e jaars student om advies. De student vond het op een andere pagina moet staan, maar ik heb toegelicht waarom de stekjes zich op de overzichtpagina moeten bevinden, namelijk: Het maakt duidelijk wat voor producten de website aanbiedt, het maakt het gemakkelijker voor de gebruiker om te vinden wat ze zoeken. |
+| 5. Zou het nuttig zijn om selectie label opties toe te voegen aan het formulier? |De opdrachtgever vindt van wel en wil dat dit toegevoegd wordt aan de API|
+| 6. Moet een gebruiker in staat zijn om meerdere plantjes tegelijk te uploaden of niet? | De opdrachtgever wil dat de gebruiker meeren foto kan inzien van de plantjes, zodat de gebruiken bijvoorbeeld kan close-up shot kan toevoegen van een zieke stengel of blad.  |
 
 ### Reflectie 
+Tijdens de presentatie presenteerde ik de overzichtspagina en het formulier. De opdrachtgever was vooral enthousiast over de iconen voor de verzorging data op de plantenkaartjes. Ik stelde vervolgens ideeën voor per sectie:
 
-Dives en browseries versie niet benoemt tijdens het presenteren. 
+Footer sectie: hier kan de gebruiker zich aanmelden voor een nieuwsbrief.
+Info sectie: ik stelde voor om een step-by-step-carousel te bouwen.
+
+To-Do: 
+Naamgeving: verander de het woord "stekjes" naar "planten"
+Toelichting browser versies en devices aan opdrachtgever. 
+
+
 
 
 
