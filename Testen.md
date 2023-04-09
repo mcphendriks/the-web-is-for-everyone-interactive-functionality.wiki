@@ -42,21 +42,25 @@ Toelichting browser versies en devices aan opdrachtgever.
 Test je site op verschillende devices
 
 **Op welk apparaat heb je getest?**
-iphone 13 PRO: - Scherm beweegt horizontaal, foto laat niet in cyclic.
-Ipod in safari browser versie 6.0: Het hamburger menu is niet meer zichtbaar, maar wel de dropdownlist met links in de navigatie-bar erin. De position center werkt niet van mijn formulier: 
 
-Bij bovenstaande apparaten moet ik eerst naar github om naar cyclic url link te gaan. Als ik de cyclic url uittyp geeft die een error foutmelding aan in de browser. 
- 
+| Devices | uitslag |
+| ------------- | ------------- |
+| Iphone 13 Pro  | Scherm beweegt horizontaal,  Het hamburger menu is niet meer zichtbaar, maar wel de dropdownlist met links in de navigatie-bar erin. De position center werkt niet van mijn formulier:  |
+| Ipod  |  |
+| Iphone 5S | Content Cell  |
+
+
 **Op welke browser heb je getest?**
-Iphone 5s safari browser 12
 
-Huawei browser 2 jaar oud: Drop down - filter dropdown click functie werkt niet in JS. Werkt wel 
+| Browser versies | uitslag |
+| ------------- | ------------- |
+| safari browser 12  | Scherm beweegt horizontaal | foto  |
+| Huawei browser (2 jaar oud)|  |
+|  | Content Cell  |
 
+**Reflectie**
+Ik wil tijdens de volgende sprint ook andere studenten vragen om issues in te dienen met betrekking tot het testen van verschillende browsers en apparaten.
 
-**-Op welke browser versie heb je getest?**
-Chrome 102 is a web browser
-
-**Schiet issues in op jezelf en bij andere!**
 
 ### Toegankelijkheid 
 
