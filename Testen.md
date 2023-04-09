@@ -58,6 +58,10 @@ Test je site op verschillende devices
 | Huawei browser (2 jaar oud)|  |
 |  | Content Cell  |
 
+**disable JS**
+
+
+
 **Reflectie**
 Ik wil tijdens de volgende sprint ook andere studenten vragen om issues in te dienen met betrekking tot het testen van verschillende browsers en apparaten.
 
