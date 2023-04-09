@@ -8,6 +8,8 @@ Gebruik [caniuse.com](https://caniuse.com), [html5test.com](https://html5test.co
 
 ### Presenteren opdrachtgever 
 
+Doc opdrachtgever presentatie: documenteer in de wiki de presentatie benoem dat de cards leuk waren en het idee van de nieuwsbrief om op de hoogte te blijven. Omschrijf ook de conversatie met 2e jaars over het wel of niet toevoegen van overzichtspagina hompage + tinder flow + carousel info pagina. + naamgeving stekje of plant -> emailen
+
 #### Vragen en antwoord 
 
 
