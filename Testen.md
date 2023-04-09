@@ -55,6 +55,46 @@ Chrome 102 is a web browser
 
 ### Toegankelijkheid 
 
+### Keyboard Tab: 
+
+Keyboard tests zijn een belangrijk. Het is essentieel dat de gebruiken met het toetsenborden kan navigeren, zoals mensen met een beperking of mensen die liever geen muis gebruiken. Er zijn nog veel meer verbetering die toegepast kunnen worden, zoals het skip-to-content button toepassen op secties binnen de website.
+
+1. **Navigatie-bar**
+- De focus bevindt zich pas in de content-links. Om ervoor te zorgen dat die bij het logo begint, moet ik nog uitzoeken voor sprint 10, daarnaast wil de gebruiker ook de mogelijkheid bieden om de volgende secties:
+ -- intro-sectie:  om sneller de beschikbare plantjes te tonen, mocht de gebruiker meerdere malen de website bezoeken. 
+ -- navigatie-links
+- **Screenshot:**
+<img width="500" alt="Screenshot 2023-04-07 at 16 31 28" src="https://user-images.githubusercontent.com/106346778/230712157-754cb00f-8f45-4e5f-898b-0623a8cd759e.png">
+
+### Lighthouse Test:
+
+- Beschrijfbare naam links:
+-- **Screenshot:**
+<img width="633" alt="Screenshot 2023-04-08 at 11 14 29" src="https://user-images.githubusercontent.com/106346778/230713710-9a3d51e1-62c7-4744-80dc-488cf0f5dd46.png">
+
+-- **Fix:** issue: [624e7a0](https://github.com/mcphendriks/the-web-is-for-everyone-interactive-functionality/commit/624e7a082fee9cc78bd70cac05cdd3740441ffee)
+
+
+
+
+
+
+- Color contrast
+
+-- **Screenshot:**
+
+<img width="300" alt="Screenshot 2023-04-07 at 16 27 48" src="https://user-images.githubusercontent.com/106346778/230712409-ee3887be-351d-4225-8035-7c784e772aae.png">
+
+-- **Fix:** [fe23f5f](https://github.com/mcphendriks/the-web-is-for-everyone-interactive-functionality/commit/fe23f5fc713adcb96e3f8a0ac8d0f9de7a111067)
+
+- **Resultaat:**
+De oranje kleur is de gekozen huisstijl van de opdrachtgever. Deze kleur wilt de opdrachtgever graag behouden.  
+
+<img width="300" alt="Screenshot 2023-04-09 at 08 13 37" src="https://user-images.githubusercontent.com/106346778/230757674-051d4fec-6072-490b-b99b-62892fd08e01.png">
+<img width="300" alt="Screenshot 2023-04-09 at 07 57 15" src="https://user-images.githubusercontent.com/106346778/230757801-5ab3a3e1-bb60-4376-8a60-43ad05eff465.png">
+
+
+
 ### Fix Issues
 #1 
 In de eerste regel binnen de loop gebruik ik "stekje.fotos" in plaats van "stekjes.fotos". Deze inconsistentie veroorzaakte de fout waardoor mijn data uit de api niet werd getoond. 
