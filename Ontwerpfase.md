@@ -128,7 +128,9 @@ _stap 2: Ik schets alle _routes_ uit in een Control Flow diagram, per _route_ sc
 
 | Code  | Schets | Bevindingen |
 | ------------- | ------------- |------------- |
-| [#5e95d10 V-2](https://github.com/mcphendriks/the-web-is-for-everyone-interactive-functionality/commit/5e95d105c0a2974aeb7195daed4fa6ff45d2a7f3) |  <img width="250" alt="Screenshot 2023-04-10 at 12 45 39" src="https://user-images.githubusercontent.com/106346778/230887698-4afaf5ae-4399-445b-a311-2d0faf39b82f.png">|
+| [#5e95d10 V-2](https://github.com/mcphendriks/the-web-is-for-everyone-interactive-functionality/commit/5e95d105c0a2974aeb7195daed4fa6ff45d2a7f3) |  <img width="250" alt="Screenshot 2023-04-10 at 12 45 39" src="https://user-images.githubusercontent.com/106346778/230887698-4afaf5ae-4399-445b-a311-2d0faf39b82f.png">| De logica is mijn duidelijk geworden omdat ik video van de workschop van Suus heb terug gekeken en de code van Justus heb ingezien. Aan de hand van mijn informatie uit de workschop is de logica duidelijker worden |
+![image](https://user-images.githubusercontent.com/106346778/230889146-419d3fd7-94b8-43f9-8a0a-0ec12291af06.png)
+|
  
 
 
