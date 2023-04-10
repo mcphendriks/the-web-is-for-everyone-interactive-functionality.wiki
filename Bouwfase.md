@@ -22,8 +22,158 @@ Vervolgens navigeert dit naar het gedeelte waar u deze naam als ID op de pagina 
 
 Je bouwt je website in 3 lagen, volgens het principe van _Progressive Enhancement_. 
 1. Eerst bouw je de _core functionality_ van je website in HTML en met behulp van formulieren en NodeJS, voor het server-side afhandelen van het posten van data. (Content layer)
+
+_core functionality formulier_
+
+schets: 
+[#ontwerp-core-functionality--breakdown](https://github.com/mcphendriks/the-web-is-for-everyone-interactive-functionality/wiki/Ontwerpfase#ontwerp-core-functionality--breakdown)
+
+```
+<form action="/" method="post">
+        <fieldset class="drop-zone" enctype="multipart/form-data">
+            <input class="input-file" type="file" name="bestanden" id="file" accept=".jpeg,.jpg,.png">
+            <label for="file" class="drop-zone-label box__dragndrop">
+                <span>Selecteer je afbeelding</span>
+            </label>
+            <p>Sleep bestanden hierheen of klik om bestanden te selecteren</p>
+        </fieldset>
+
+
+        <fieldset class="data-zone">
+            <legend>Gegevens planten</legend>
+
+            <label for="naam">title:</label><span>*Verplicht</span>
+            <input type="text" name="naam" id="name" placeholder="Hoe heet jouw stekje?" value="<% locals.naam ?? '' %>"
+                required>
+
+            <label for="voeding">Voeding:</label>
+            <input type="text" name="voeding" id="voeding" placeholder="Heeft jouw stekje veel of weinig water nodig?"
+                value="<% locals.voeding ?? '' %>">
+
+            <label for="giftig">Giftig:</label>
+            <input type="text" name="giftig" id="giftig" placeholder="Laat ons weten of je plantje giftig is"
+                value="<% locals.giftig ?? '' %>">
+
+            <label for="verpotten">Verpotten</label>
+            <input type="text" name="verpotten" id="verpotten" placeholder="Hoevaak moet jouw stekje verpot worden?"
+                value="<% locals.verpotten ?? '' %>">
+
+            <label for="country" placeholder="..." value="<% locals.landvanherkomst ?? '' %>">Land van herkomst</label>
+            <select id="country" name="country">
+                <option value="australia">Australia</option>
+                <option value="canada">Canada</option>
+                <option value="usa">USA</option>
+            </select>
+
+            <label for="discripe">Omschrijving:</label>
+            <textarea type="text" placeholder="Vertel meer over je stekje"></textarea>
+            </div>
+        </fieldset>
+        <button type="submit">Plant doneren</button>
+        <a href="/">Terug naar de stekjes</a>
+    </form>
+```
 2. Daarna voeg je CSS toe voor feedback voor de gebruiker en om de huisstijl toe te passen. (Presentation layer)
+
+```
+/* FORM  */
+
+form,
+.drop-zone {
+  --btn-bg-color: #2c4c1c;
+  margin-inline: auto;
+  width: 60vh;
+}
+
+fieldset {
+  margin-top: 0.75rem;
+  background-color: var(--form-bg-color);
+  border: none;
+  border-radius: 0.5em;
+}
+
+.data-zone label {
+  margin-top: 1.15rem;
+  margin-bottom: 0.25rem;
+}
+
+input[type="text"],
+select,
+textarea {
+  margin: 0.2em 0;
+  width: 100%;
+  padding: 0.8em;
+  border-radius: 0.5em;
+  display: inline-block;
+  border: 1px solid #ccc;
+}
+
+button[type="submit"] {
+  margin-top: 1em;
+  width: 100%;
+  border: none;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  padding: 1em;
+  cursor: pointer;
+  background-color: var(--btn-bg-color);
+  font-weight: 600;
+  border-radius: 0.5em;
+  font-size: 16px;
+}
+
+.back-link {
+  margin-top: 1em;
+  text-align: center;
+}
+
+.back-link a {
+  color: var(--btn-bg-color);
+  font-weight: 600;
+}
+
+.section-social svg {
+  fill: #2c4c1c;
+  width: 30px;
+}
+
+/* FORM DRAG AND DROP  */
+
+.drop-zone {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 40vh;
+}
+.input-file {
+  height: 20em;
+  border-radius: 0.5em;
+  overflow: hidden;
+  position: absolute;
+  all: inset;
+  opacity: 0;
+}
+
+.input-file + .drop-zone-label {
+  font-size: 1.25em;
+  font-weight: 700;
+  color: white;
+  background-color: #2c4c1c;
+  display: inline-block;
+  border-radius: 0.5rem;
+  padding: 1em;
+}
+
+.drop-zone-label svg {
+  fill: #fff;
+}
+
+```
+
 3. Tot slot voeg je JavaScript (en CSS) toe om de User Experience te verbeteren. (Client-side scripting)
+Helaas nog niet aan toegekomen maar dit neem ik mee voor sprint 10
 
 
 ***
