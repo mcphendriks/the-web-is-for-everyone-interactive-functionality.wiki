@@ -58,7 +58,8 @@ Test je site op verschillende devices
 | Huawei browser (2 jaar oud)|  |
 |  | Content Cell  |
 
-**disable JS**
+
+### Disable JavaScript 
 
 
 
