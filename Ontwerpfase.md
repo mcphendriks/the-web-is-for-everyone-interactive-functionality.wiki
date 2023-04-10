@@ -81,7 +81,7 @@ Wanneer de gebruiker geen gerelateerde afbeelding is geupload, wordt er dan ook 
 ### Presentatie ontwerpkeuzes en code toelichting
 📅 _(Day 5 | 24-03-2023)_
 
-Tijdens deze presentatie ben ik er achter gekomen...... .
+Tijdens deze presentatie ben ik er achter gekomen dat ik nog wat data uit de api nodig heb om mijn design af te ronden en daarom heb ik de onderstaande issue verstuurd. 
 
 Issues ingeschoten: 
 [Link issue | toevoegen waarde "beschrijving"](https://github.com/fdnd-agency/buurtcampus-oost/issues/15)
