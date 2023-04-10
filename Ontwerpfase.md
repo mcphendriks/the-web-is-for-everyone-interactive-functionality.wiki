@@ -93,10 +93,14 @@ Issues ingeschoten:
 ### side-map refactor: 
 
 V1
-<img width="600" alt="Screenshot 2023-04-10 at 11 08 39" src="https://user-images.githubusercontent.com/106346778/230871344-ef0cfe2b-e75b-403a-b0a0-cc12f794efef.png">
+
+<img width="500" alt="Screenshot 2023-03-22 at 13 38 08" src="https://user-images.githubusercontent.com/106346778/226907026-b57b9bb0-0e71-4666-9ae9-16b89a76cf63.png">
+
 
 V2
-<img width="500" alt="Screenshot 2023-03-22 at 13 38 08" src="https://user-images.githubusercontent.com/106346778/226907026-b57b9bb0-0e71-4666-9ae9-16b89a76cf63.png">
+
+<img width="600" alt="Screenshot 2023-04-10 at 11 08 39" src="https://user-images.githubusercontent.com/106346778/230871344-ef0cfe2b-e75b-403a-b0a0-cc12f794efef.png">
+
 
 *Reflectie*
 Tijdens het opnieuw schetsen van de side-map vanuit de workschop van Joost. Ben ik erachter gekomen dat V1 totaal fout is omdat dit "hoe werkt het?" en verzorging geen mappen zijn en hier gebeurt dus niks.
