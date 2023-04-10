@@ -103,18 +103,34 @@ V2
 
 
 *Reflectie*
-Tijdens het opnieuw schetsen van de side-map vanuit de workschop van Joost. Ben ik erachter gekomen dat V1 totaal fout is omdat dit "hoe werkt het?" en verzorging geen mappen zijn en hier gebeurt dus niks.
+In de V1 van de site-map zie je de volgende nav-bar links: "hoe werkt het" en "verzorging" die alleen content weergeven op de pagina zelf. Deze zijn ook opgenomen in de schets, maar tonen geen aparte pagina of functies en dragen niet bij aan het navigeren op de pagina. Ze zijn dus overbodig.
 
-V2 
-Doc: control-flow documenteren, Wat ging goed wat waren mijn obstakels en waarom kwam ik er niet uit?
+In V2 is te zien dat er op de homepagina verschillende kaartjes van planten worden weergegeven en dat er een aparte pagina is voor het aanmelden van een nieuwe plant. Wanneer er op de kaartjes wordt geklikt, wordt de gebruiker naar een detailpagina geleid. Deze pagina zal ik in sprint 10 verder uitwerken.
 
 ### V1 en V2 Schets 
+
+**Versie-1**
+
+| Code  | Schets | Bevindingen
+| ------------- | ------------- |------------- |
+| [Code V-1 ](https://github.com/mcphendriks/the-web-is-for-everyone-interactive-functionality/blob/6fe82ecb0df3e2321b16e9d8f411e57981fce75d/routes/index.js)   | <img width="250" alt="Screenshot 2023-04-10 at 11 40 58" src="https://user-images.githubusercontent.com/106346778/230876995-9383ff3f-6975-4a0c-8cd9-b2a85c1af853.png"> | Tijdens het schetsen begreep ik de logica niet meer, door de mappen-structuur. oewel de post zich bevindt in index.js (homepagina), vind ik het logischer dat de post request response in de Plantnew pagina wordt geplaatst, omdat hier ook de data wordt opgehaald van het formulier en het formulier wordt getoond om een nieuw plantje te uploaden. Ik heb dit samen met Krijn ontwikkeld en begreep de logica op dat moment wel, maar in Versie-2 heb ik een betere oplossing gevonden, na het tekenen van de side-map|
+
+
+
+
+
+**Versie-2**
+
+| Code  | Schets | Bevindingen |
+| ------------- | ------------- |------------- |
+| [#5e95d10 V-2](https://github.com/mcphendriks/the-web-is-for-everyone-interactive-functionality/commit/5e95d105c0a2974aeb7195daed4fa6ff45d2a7f3) |   | |
+
 
 
 Door het gebruik maken een Control Flow beschrijf ik de logica/ structuur van je code. En toont ik de volgorde van methodes en functies die  Hierdoor  krijg ik een duidelijk overzicht van hoe de code werkt en in welke volgorde.
 
 _Mijn bevinden tijdens de control flow:_
-Tijdens de control flow heb ik opgemerkt dat mijn naamgeving van de files zijn niet logische, zowel mijn client-side.ejs en server-side.js files. Zoals je kan zien geven betekent file-plantNew en file-plantForm hetzelfde. Er wordt namelijk aan de hand van een formulier invullen  een nieuw plantje geupload. Dit kan dus voor verwarring zorgen voor zowel mijzelf en mensen die een code-review doen. Vervolgens kun je hier zien (link issues) hoe ik de naamgeving heb aangepast. 
+Tijdens de control flow heb ik opgemerkt dat mijn naamgeving van de files zijn niet logische, zowel mijn client-side.ejs en server-side.js files. Zoals je kan zien geven betekent file-plantNew en file-plantForm hetzelfde. Er wordt namelijk aan de hand van een formulier invullen  een nieuw plantje geupload. Dit kan dus voor verwarring zorgen voor zowel mijzelf en mensen die een code-review doen. Vervolgens kun je hier zien [fix: issue naamgeving](https://github.com/fdnd-task/the-web-is-for-everyone-interactive-functionality/commit/9c26a3e0d2634e25a3ad00ac15d995d6f9176954) hoe ik de naamgeving heb aangepast. 
 
 **JS-files**
 
