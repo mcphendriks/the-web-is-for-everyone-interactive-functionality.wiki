@@ -90,7 +90,11 @@ Issues ingeschoten:
 
 ## Control-flow 
 
+Voor deze opdracht schets ik de Node-code van de routes, welke data wordt geladen en doorgegeven, zodat het duidelijk is hoe de server-side code werkt. 
+
 ### side-map refactor: 
+_stap 1: Eerst teken ik een side-map van verschillende pagina's die ik heb gemaakt (overzichtspagina - aanmeld plant-pagina) 
+Vervolgens Schrijf ik per pagina de _url_ en de _parameters_ die worden meegestuurd_
 
 V1
 
@@ -107,7 +111,8 @@ In de V1 van de site-map zie je de volgende nav-bar links: "hoe werkt het" en "v
 
 In V2 is te zien dat er op de homepagina verschillende kaartjes van planten worden weergegeven en dat er een aparte pagina is voor het aanmelden van een nieuwe plant. Wanneer er op de kaartjes wordt geklikt, wordt de gebruiker naar een detailpagina geleid. Deze pagina zal ik in sprint 10 verder uitwerken.
 
-### V1 en V2 Schets 
+### V1 en V2 Schets Control-flow
+_stap 2: Ik schets alle _routes_ uit in een Control Flow diagram, per _route_ schets ik de functies en methodes die worden uitgevoerd en de bijbehorende EJS en vervolgens noteer welke url wordt meegestuurd met een _fetch_, en of het een _GET_ of _POST_ is en schrijf ik ook op welke _data_ wordt doorgegeven aan een volgende functie of methode _
 
 **Versie-1**
 
@@ -131,6 +136,20 @@ Door het gebruik maken een Control Flow beschrijf ik de logica/ structuur van je
 
 _Mijn bevinden tijdens de control flow:_
 Tijdens de control flow heb ik opgemerkt dat mijn naamgeving van de files zijn niet logische, zowel mijn client-side.ejs en server-side.js files. Zoals je kan zien geven betekent file-plantNew en file-plantForm hetzelfde. Er wordt namelijk aan de hand van een formulier invullen  een nieuw plantje geupload. Dit kan dus voor verwarring zorgen voor zowel mijzelf en mensen die een code-review doen. Vervolgens kun je hier zien [fix: issue naamgeving](https://github.com/fdnd-task/the-web-is-for-everyone-interactive-functionality/commit/9c26a3e0d2634e25a3ad00ac15d995d6f9176954) hoe ik de naamgeving heb aangepast. 
+
+
+- [How to create a UX Sitemap: a simple guideline](https://uxdesign.cc/how-to-create-a-ux-sitemap-a-simple-guideline-8786c16f85c1)
+- [Sitemaps & Information Architecture (IA)](https://xd.adobe.com/ideas/process/information-architecture/sitemap-and-information-architecture/)
+- [Wat is Control Flow](https://en.wikipedia.org/wiki/Control_flow)
+- [Control Flow Diagram](https://en.wikipedia.org/wiki/Control-flow_diagram)
+<!-- - [What is Activity Diagram?](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-activity-diagram/) -->
+
+
+
+### Ontwerpen
+
+
+
 
 **JS-files**
 
